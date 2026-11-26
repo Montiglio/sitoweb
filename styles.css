@@ -210,63 +210,6 @@ p {
   line-height: 1.1;
 }
 
-.event-gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 1.5rem;
-}
-
-.event-card {
-  overflow: hidden;
-  border: 1px solid rgba(34, 34, 34, 0.1);
-  border-radius: 0.5rem;
-  background: #fff;
-  box-shadow: 0 14px 34px rgba(17, 24, 39, 0.08);
-}
-
-.event-card img {
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  background: #f3f4f6;
-}
-
-.event-card--document {
-  grid-column: 1 / -1;
-}
-
-.event-document-pages {
-  display: grid;
-  gap: 1rem;
-  padding: 1rem;
-  background: #f3f4f6;
-}
-
-.event-card--document .event-document-pages img {
-  height: auto;
-  aspect-ratio: auto;
-  object-fit: contain;
-  background: #fff;
-}
-
-.event-card-content {
-  padding: 1rem;
-}
-
-.event-card-content h2 {
-  margin: 0;
-  font-size: 1.35rem;
-}
-
-.event-number {
-  margin: 0 0 0.25rem;
-  color: #0f766e;
-  font-size: 0.82rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
 .contact-grid {
   display: grid;
   gap: 2rem;
